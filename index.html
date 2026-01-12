@@ -2,12 +2,15 @@
 <html>
   <head>
     <meta charset="UTF-8" />
-    <title>Hello World!</title>
+    <title>to-do</title>
 
   </head>
   <body>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
+    <h1>My to-do list:</h1>
+    <input id="task-input" placeholder="Add new task..."></input>
+    <button id="add-task-btn"> + task</button>
+
+    <ul id="task-list"></ul>
     <script type="module" src="/src/renderer.js"></script>
   </body>
 </html>
